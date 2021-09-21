@@ -5,6 +5,8 @@ One queue by domain event
 
 https://www.cloudamqp.com/blog/part1-rabbitmq-best-practice.html
 
+https://thepracticaldeveloper.com/produce-and-consume-json-messages-with-spring-boot-amqp/
+
 content_type  --  application/json
 content_encoding -- utf-8
 priority -- 0
